@@ -2,7 +2,7 @@
 
 **Deep dive chosen:** Customer Segmentation (RFM plus business rules)
 **Data:** ApexPlanet_DataAnalytics_Dataset.xlsx, 1,000 orders, 947 customers, 1 Jan 2025 to 1 Jan 2026
-**Live dashboard:** <paste dashboard link here>
+**Live dashboard:** <https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1?publish=yes>
 
 ## 1. Why segmentation
 
