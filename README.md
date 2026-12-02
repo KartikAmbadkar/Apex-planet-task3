@@ -9,7 +9,7 @@
 | 🎥 **LinkedIn video demo** | <PASTE LINKEDIN POST LINK> |
 | 📄 **Full report** | [Task3_DeepDive_Report.md](Task3_DeepDive_Report.md) |
 
-![Dashboard preview](dashboard/screenshots/dashboard.png)
+![Dashboard preview](Dashboard/Screenshots/Dashboard 1.png)
 
 ## Objective
 Answer a multi-faceted business question, "which customers are worth the most and where are we losing them?", with a deep-dive analysis and an interactive dashboard.
