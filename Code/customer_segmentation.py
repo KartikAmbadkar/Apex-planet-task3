@@ -2,7 +2,7 @@ import pandas as pd, numpy as np, json
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
-P='ApexPlanet_DataAnalytics_Dataset.xlsx'  # put the file next to this script
+P='../Data/ApexPlanet_DataAnalytics_Dataset.xlsx'  
 d=pd.read_excel(P)
 d['Order_Date']=pd.to_datetime(d.Order_Date)
 d['Age_Imputed']=d.Age.isna()
@@ -21,7 +21,7 @@ kpi['h2_vs_h1']=full.iloc[6:].sum()/full.iloc[:6].sum()-1
 print(kpi)
 # Rule-based RFM
 c['R']=pd.qcut(c.Recency,4,labels=[4,3,2,1]).astype(int)
-c['F']=np.where(c.Frequency>=2,2,1)  # only 5% repeat -> binary
+c['F']=np.where(c.Frequency>=2,2,1)  
 c['M']=pd.qcut(c.Monetary,4,labels=[1,2,3,4]).astype(int)
 def seg(r):
     if r.F==2 and r.M>=3: return 'Champions'
