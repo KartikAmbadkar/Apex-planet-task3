@@ -5,11 +5,11 @@
 
 | | |
 |---|---|
-| 📊 **Live dashboard (Tableau Public)** | <PASTE TABLEAU PUBLIC LINK> |
+| 📊 **Live dashboard (Tableau Public)** |https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1?publish=yes|
 | 🎥 **LinkedIn video demo** | <PASTE LINKEDIN POST LINK> |
 | 📄 **Full report** | [Task3_DeepDive_Report.md](Task3_DeepDive_Report.md) |
 
-![Dashboard preview](dashboard/screenshots/dashboard.png)
+![Dashboard preview](Dashboard/Screenshots/Dashboard1.png)
 
 ## Objective
 Answer a multi-faceted business question, "which customers are worth the most and where are we losing them?", with a deep-dive analysis and an interactive dashboard.
