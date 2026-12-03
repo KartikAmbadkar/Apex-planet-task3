@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| 📊 **Live dashboard (Tableau Public)** |https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1?publish=yes|
-| 🎥 **LinkedIn video demo** | <PASTE LINKEDIN POST LINK> |
-| 📄 **Full report** | [DeepDive_Report.md](DeepDive_Report.md) |
+| **Live dashboard (Tableau Public)** |https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1?publish=yes|
+| **LinkedIn video demo** | <PASTE LINKEDIN POST LINK> |
+| **Full report** | [DeepDive_Report.md](DeepDive_Report.md) |
 
 ![Dashboard preview](Dashboard/Screenshots/Dashboard1.png)
 
