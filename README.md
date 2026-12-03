@@ -56,19 +56,6 @@ Cohort analysis was not suitable (95% of customers ordered once) and funnel anal
 ## Dashboard
 Built in Tableau Public from `data/orders_with_segments.csv`. Filters: city, category, gender, age group and segment. Clicking a segment filters every chart.
 
-## Repository structure
-```
-├── README.md
-├── Task3_DeepDive_Report.md
-├── data/
-│   ├── ApexPlanet_DataAnalytics_Dataset.xlsx
-│   ├── orders_with_segments.csv
-│   └── rfm_segments.csv
-├── code/
-│   └── customer_segmentation.py
-└── dashboard/
-    └── screenshots/
-```
 
 ## How to reproduce
 ```bash
