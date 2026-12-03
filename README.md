@@ -60,7 +60,6 @@ Built in Tableau Public from `data/orders_with_segments.csv`. Filters: city, cat
 ## How to reproduce
 ```bash
 pip install pandas numpy scikit-learn openpyxl
-# copy the xlsx next to the script, or edit the path inside it
 python code/customer_segmentation.py
 ```
 
