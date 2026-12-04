@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | **Live dashboard (Tableau Public)** |https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1?publish=yes|
-| **LinkedIn video demo** | <PASTE LINKEDIN POST LINK> |
+| **LinkedIn video demo** |https://www.linkedin.com/feed/update/urn:li:activity:7534635672830160896/|
 | **Full report** | [DeepDive_Report.md](DeepDive_Report.md) |
 
 ![Dashboard preview](Dashboard/Screenshots/Dashboard1.png)
